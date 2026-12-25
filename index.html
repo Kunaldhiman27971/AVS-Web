@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17392d">
+  <meta name="description" content="Solar systems planned, installed and maintained by AVS Solar for homes and businesses in Himachal Pradesh and India.">
+  <title>AVS Solar | Sustainable Rooftop Solar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="top" aria-hidden="true"></div>
+  <div class="entryway" id="entryway" role="dialog" aria-label="Welcome to AVS Solar">
+    <canvas id="entryway-scene" aria-hidden="true"></canvas>
+    <!-- <div class="entryway-mark"><img src="assets/brand/logo.png" alt=""><span>AVS SOLAR</span></div> -->
+    <button class="entryway-skip" id="entryway-skip" type="button">Enter site <span aria-hidden="true">→</span></button>
+  </div>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="AVS Solar home"><img class="logo-image" src="assets/brand/logo.png" alt=""><span>AVS <b>SOLAR</b></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#solutions">Solutions</a>
+      <a href="#products">Products</a>
+      <a href="#gallery">Projects</a>
+      <a href="#calc">Savings</a>
+      <a class="btn nav-cta" href="#finder">Free quote</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-photo" src="assets/products/solar-roof-home.jpg" alt="A modern home with solar panels fitted across its tiled roof" fetchpriority="high">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> ROOFTOP SOLAR, ROOTED IN HIMACHAL.</p>
+        <h1>Built for your home.<br>Better for <em>our planet.</em></h1>
+        <p>Turn your rooftop into your own source of clean energy. Thoughtfully designed solar for homes and businesses across India.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#finder">Let's plan your solar roof <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#solutions">Explore our solutions <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-bottom-note"><span>DESIGNED AROUND YOUR ROOF</span><i></i><span>MADE FOR A BRIGHTER TOMORROW</span></div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div>RESIDENTIAL <i>✳</i> COMMERCIAL <i>✳</i> INDUSTRIAL <i>✳</i> EPC <i>✳</i> MAINTENANCE <i>✳</i> CONSULTANCY <i>✳</i> RESIDENTIAL <i>✳</i> COMMERCIAL <i>✳</i> INDUSTRIAL <i>✳</i> EPC <i>✳</i> MAINTENANCE <i>✳</i> CONSULTANCY <i>✳</i></div></div>
+
+    <section id="solutions" class="content-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">HOW WE CAN HELP</p><h2>Energy for every ambition.</h2></div>
+        <p>From the first feasibility check to long-term care, we're with you at every step.</p>
+      </div>
+      <div id="sols" class="services-list"></div>
+    </section>
+
+    <section id="products" class="content-section soft-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">BUILT FOR YOUR SYSTEM</p><h2>Solar products.</h2></div>
+        <p>Explore the components that bring a reliable solar installation together.</p>
+      </div>
+      <div class="product-tabs chips" id="tabs" aria-label="Product categories"></div>
+      <div class="carousel-controls" aria-label="Product carousel controls">
+        <button class="book-arrow product-arrow" id="product-prev" type="button" aria-label="Previous products">←</button>
+        <button class="book-arrow product-arrow carousel-toggle" id="product-pause" type="button" aria-label="Pause product auto-scroll" aria-pressed="false">Ⅱ</button>
+        <button class="book-arrow product-arrow" id="product-next" type="button" aria-label="Next products">→</button>
+        <span class="book-counter" id="product-counter"></span>
+      </div>
+      <div class="product-book product-carousel" id="product-book" role="region" aria-label="Solar product carousel" tabindex="0">
+        <div class="product-spread product-track" id="product-track"></div>
+      </div>
+      <p class="helper-text">Open the linked datasheet or product brochure for technical details. Confirm the current model, availability and specifications with AVS before purchase.</p>
+    </section>
+
+    <section class="brand-section" aria-labelledby="brand-title">
+      <div class="brand-heading"><p class="eyebrow">A FEW NAMES YOU MAY KNOW</p><h2 id="brand-title">India's solar landscape.</h2><p>Explore Indian solar and energy brands. These independent references do not imply an AVS partnership, dealership or product availability.</p></div>
+      <div class="carousel-controls brand-controls" aria-label="Brand carousel controls">
+        <button class="book-arrow product-arrow" id="brand-prev" type="button" aria-label="Previous brands">←</button>
+        <button class="book-arrow product-arrow carousel-toggle" id="brand-pause" type="button" aria-label="Pause brand auto-scroll" aria-pressed="false">Ⅱ</button>
+        <button class="book-arrow product-arrow" id="brand-next" type="button" aria-label="Next brands">→</button>
+        <span class="book-counter" id="brand-counter"></span>
+      </div>
+      <div class="brand-scroll" id="brand-scroll" role="region" aria-label="Scrollable Indian solar and energy brand directory" tabindex="0">
+        <div class="brand-track" id="brand-track"></div>
+      </div>
+    </section>
+
+    <section class="content-section why-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE AVS DIFFERENCE</p><h2>Good energy, well delivered.</h2></div>
+      </div>
+      <div class="cards">
+        <article class="card"><img class="card-photo" src="assets/products/solar-installation-detail.webp" alt="Solar equipment being connected during an installation" loading="lazy"><div class="card-copy"><span class="card-number">01 / COMPLETE CARE</span><h3>From first sketch to switch-on.</h3><p>Consultation, thoughtful design, installation and support, all in one place.</p></div></article>
+        <article class="card"><img class="card-photo" src="assets/products/solar-array-india.webp" alt="Rows of solar panels ready to capture sunlight" loading="lazy"><div class="card-copy"><span class="card-number">02 / MADE FOR YOUR SITE</span><h3>Your roof comes first.</h3><p>Every recommendation starts with your roof, your energy needs and a careful feasibility check.</p></div></article>
+        <article class="card"><img class="card-photo" src="assets/products/solar-inverter-photo.webp" alt="Solar inverter equipment for monitoring a home energy system" loading="lazy"><div class="card-copy"><span class="card-number">03 / HERE FOR THE LONG RUN</span><h3>Good energy, ongoing.</h3><p>Operation and maintenance support helps your system keep working as it should.</p></div></article>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+      <div class="gallery-heading">
+        <div><p class="eyebrow">ON THE ROOFS OF HIMACHAL</p><h2>Solar in the real world.</h2></div>
+        <p>Explore real installations as the gallery glides by. Pause, swipe, drag or use the controls.</p>
+      </div>
+      <div class="gallery-controls">
+        <button class="book-arrow" id="gallery-prev" type="button" aria-label="Scroll to previous photo">←</button>
+        <button class="book-arrow carousel-toggle" id="gallery-pause" type="button" aria-label="Pause project photo auto-scroll" aria-pressed="false">Ⅱ</button>
+        <span id="gallery-counter">30 project photos</span>
+        <button class="book-arrow" id="gallery-next" type="button" aria-label="Scroll to next photo">→</button>
+      </div>
+      <div class="gallery-scroll" id="gallery-scroll" role="region" aria-label="Scrollable solar project photo gallery" tabindex="0">
+        <div class="gallery-track" id="gallery-track"></div>
+      </div>
+    </section>
+
+    <section id="finder" class="content-section enquiry-section">
+      <div class="enquiry-intro">
+        <p class="eyebrow">LET'S GET STARTED</p>
+        <h2>Your energy journey starts here.</h2>
+        <p>Tell us a little about what you need. We'll help you work out the next step.</p>
+      </div>
+      <div class="enquiry-form-wrap">
+        <div class="step-label"><span>YOUR ENQUIRY</span><span id="step-label">STEP 1 OF 3</span></div>
+        <div class="bar"><i id="prog"></i></div>
+        <form id="wiz" novalidate></form>
+      </div>
+    </section>
+
+    <section id="calc" class="content-section calculator-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">A FIRST LOOK AT YOUR SAVINGS</p><h2>Could solar work for you?</h2></div>
+        <p>Estimate a bill-based solar system and see how annual tariff increases can affect your savings.</p>
+      </div>
+      <div class="calculator-layout">
+        <form id="cf" class="calculator-form" onsubmit="return false">
+          <label>Monthly electricity use (units from bill)<input id="units" type="number" min="1" max="1000000" step="any" value="250" required></label>
+          <label>Location<select id="location"><option>Shimla</option><option>Solan</option><option>Mandi</option><option>Kangra</option><option>Other</option></select></label>
+          <label>Energy charge (₹ per unit)<input id="tar" type="number" min="0.5" max="1000" step="any" value="6" required></label>
+        </form>
+        <div class="calculator-output" aria-live="polite" id="res"></div>
+      </div>
+      <p class="fine-print">Enter the monthly units (kWh) and per-unit energy charge shown on your electricity bill; do not use the total payable amount, which can include fixed charges and taxes. This indicative system size is based on usage and approximate local sunlight, not roof area. Savings apply to energy charges only and assume a 5% tariff increase each year. Actual results depend on shading, system design, export credits, utility rules and site assessment. Subsidies and fixed charges are not included.</p>
+    </section>
+
+    <section class="process-section">
+      <div class="content-section process-inner">
+        <div class="section-heading"><div><p class="eyebrow">FROM IDEA TO IMPACT</p><h2>A path to solar.</h2></div><p>Seven considered steps. One clear route to a system designed around your site.</p></div>
+        <div class="solar-roadmap">
+          <canvas id="roadmap-scene" aria-hidden="true"></canvas>
+          <ol class="steps">
+            <li><span>01</span><strong>Consultation</strong><small>Tell us what you need.</small></li>
+            <li><span>02</span><strong>Site survey</strong><small>We learn what your site can do.</small></li>
+            <li><span>03</span><strong>Feasibility</strong><small>Check the opportunity and constraints.</small></li>
+            <li><span>04</span><strong>Design &amp; proposal</strong><small>Get a plan shaped around your site.</small></li>
+            <li><span>05</span><strong>Procurement</strong><small>Prepare the right system components.</small></li>
+            <li><span>06</span><strong>Installation</strong><small>Build, connect and commission.</small></li>
+            <li><span>07</span><strong>Ongoing care</strong><small>Keep your system performing.</small></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="content-section faq-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">GOOD TO KNOW</p><h2>Questions, answered.</h2></div>
+        <p>Have another question? <a href="#finder">Send us your requirement.</a></p>
+      </div>
+      <details><summary>Are the calculator figures final?</summary><p>No. They are indicative estimates. A site assessment is needed for an accurate proposal.</p></details>
+      <details><summary>Can I buy products on this website?</summary><p>No. You can send an enquiry and discuss your requirement with us.</p></details>
+      <details><summary>Where does AVS Solar work?</summary><p>We plan and deliver solar systems in Himachal Pradesh and across India.</p></details>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-top"><div><p class="eyebrow">VISIT OR CONTACT AVS</p><h2>Here to help you go solar.</h2></div><a class="btn btn-light" href="#finder">Talk to an AVS expert <span aria-hidden="true">→</span></a></div>
+    <div class="footer-directory">
+      <div class="footer-offices">
+        <h3>Find us</h3>
+        <div class="office-grid">
+          <article class="office-card"><span>GUJARAT · MAIN BRANCH</span><address>22–23, Torrent Hotel Compound,<br>Opp. Nagalpur College,<br>Mehsana 02 (N.G.), Gujarat 384002</address></article>
+          <article class="office-card"><span>HIMACHAL PRADESH · SUB BRANCH</span><address>122, Village Chowki, P.O. Chowki Khalet,<br>Tehsil Palampur, District Kangra,<br>Himachal Pradesh 176061</address></article>
+          <article class="office-card"><span>MOHALI · TECHNICAL BRANCH</span><address>SCF-116, 2nd Floor,<br>Industrial Area, Sector 5,<br>Mohali</address></article>
+        </div>
+      </div>
+      <div class="footer-details">
+        <a class="logo footer-logo" href="#home"><img class="logo-image" src="assets/brand/logo.png" alt=""><span>AVS <b>SOLAR</b></span></a>
+        <h3>Let's talk solar.</h3>
+        <a href="tel:+919988210808">Call +91 99882 10808</a>
+        <a href="https://wa.me/918091853310" target="_blank" rel="noopener noreferrer">WhatsApp +91 80918 53310</a>
+        <a href="mailto:avsconsultancy007@gmail.com">avsconsultancy007@gmail.com</a>
+        <a class="brochure-link" href="documents/company-brochure.pdf" target="_blank" rel="noopener noreferrer">View AVS company brochure ↗</a>
+        <div class="social-links" aria-label="AVS Solar social media">
+          <a href="https://www.youtube.com/@AVSSolar" target="_blank" rel="noopener noreferrer" aria-label="AVS Solar on YouTube">YouTube <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><details class="photo-credits"><summary>Photo credits</summary><p>Product images and manufacturer marks are sourced from the respective official brand websites; manufacturer listings do not imply an AVS partnership. Solar photographs: <a href="https://unsplash.com/photos/a-close-up-of-a-solar-panel-on-a-building-Y-sU9vO-73I" target="_blank" rel="noopener noreferrer">Newpowa</a>, <a href="https://unsplash.com/photos/a-fence-with-a-bunch-of-solar-panels-on-top-of-it-sWvDK3EO3eo" target="_blank" rel="noopener noreferrer">Shivaprakash Yaragal</a>, <a href="https://unsplash.com/photos/white-digital-device-at-71-lS_YkX3QS9c" target="_blank" rel="noopener noreferrer">Mika Baumeister</a>, <a href="https://unsplash.com/photos/a-solar-powered-generator-sitting-on-a-wooden-deck-3qpC3uZQa0k" target="_blank" rel="noopener noreferrer">Zendure</a> and <a href="https://unsplash.com/photos/solar-panel-connectors-and-wiring-on-a-roof-Y2MBLfhp2-w" target="_blank" rel="noopener noreferrer">Florida Solar Fix</a> via the <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash License</a>.</p></details><span>© AVS Solar</span></div>
+  </footer>
+
+  <button class="assistant-launcher" id="assistant-toggle" type="button" aria-expanded="false" aria-controls="assistant-panel"><span aria-hidden="true">✦</span> Solar guide</button>
+  <aside class="assistant-panel" id="assistant-panel" aria-label="AVS website solar guide" hidden>
+    <div class="assistant-header"><div><strong>AVS Solar Guide</strong><small>Instant website help · no external AI service</small></div><button type="button" id="assistant-close" aria-label="Close solar guide">×</button></div>
+    <div class="assistant-messages" id="assistant-messages" role="log" aria-live="polite"></div>
+    <div class="assistant-prompts" id="assistant-prompts">
+      <button type="button">How does rooftop solar work?</button>
+      <button type="button">How much might I save?</button>
+      <button type="button">What happens after I enquire?</button>
+    </div>
+    <form class="assistant-form" id="assistant-form">
+      <label class="sr-only" for="assistant-input">Ask about solar</label>
+      <input id="assistant-input" name="question" autocomplete="off" placeholder="Ask us about solar…">
+      <button class="btn" type="submit" aria-label="Send question">Send</button>
+    </form>
+  </aside>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Project photo viewer">
+    <button class="lightbox-close" type="button" aria-label="Close gallery">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure><img id="lightbox-image" alt=""></figure>
+    <button class="lightbox-next" type="button" aria-label="Next photo">›</button>
+    <p class="lightbox-count" id="lightbox-count"></p>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
+  <script src="js/script.js" defer></script>
+  <script type="module" src="js/three-experience.js"></script>
+</body>
+</html>
